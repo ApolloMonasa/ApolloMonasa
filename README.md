@@ -1,41 +1,37 @@
-## Hi , I am ApolloMonasa!
+## Hi, I'm Yuliang Xiao (ApolloMonasa) 👋
 
-I am a sophomore/junior undergraduate student majoring in Computer Science from Hangzhou Dianzi University.
+CS undergraduate at **Hangzhou Dianzi University (HDU)**, based in **Hangzhou, China**.  
+Focused on **Database Kernels, Storage Engines, Operating Systems, and AI Data Infrastructure** in **Rust**, **C++**, and **Go**.
+
+- 🔭 Currently contributing to cloud-native storage/query engines ([GreptimeDB](https://github.com/GreptimeTeam/greptimedb)) and Rust OS kernels ([Asterinas](https://github.com/asterinas/asterinas)).
+- 💼 Open to **Database / Storage / OS / AI Infra** internships & open-source collaboration.
+- 🌐 Blog: [apollomonasa.github.io](https://apollomonasa.github.io/) · 📫 Email: [apollomonasa@gmail.com](mailto:apollomonasa@gmail.com)
 
 ![Isometric Commit Calendar](metrics.plugin.isocalendar.fullyear.svg)
 
-## Tech Stack
+---
 
-### Backend
-<p><strong>Languages & Frameworks</strong></p>
-<p align="left">
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=java&svgfill=f89820">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=go&svgfill=00ADD8">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=cplusplus&svgfill=00599C">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=python&svgfill=3776AB">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=%F0%9F%A5%83&desc=gin">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=%F0%9F%93%A3&desc=echo">
-</a>
-</p>
+### 🛠️ Selected Systems Projects
 
-<p><strong>Database Development</strong></p>
-<p align="left">
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=mysql&svgfill=4479A1">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=postgresql&svgfill=336791">
-</a>
-</p>
+- **[MindScrath/Focos](https://github.com/MindScrath/Focos)** `Rust` `no_std` `RISC-V`  
+  A from-scratch Unix-like OS kernel (~54K LoC Rust) running Alpine's dynamic `gcc` / `make` / `vim` / `git` toolchain on QEMU and physical **StarFive VisionFive2** hardware. Built the safe-Rust unified VFS (`MountNamespace`, `MS_BIND`, POSIX DAC), read-write Ext4 & FAT32 with a shared write-through block cache, VisionFive2 `DwMshc` SD & `Uart16550` drivers, Linux differential contract test suites, and zero-`unsafe` HNSW storage acceleration.
 
+- **[ApolloMonasa/HDB](https://github.com/ApolloMonasa/HDB)** `C++17`  
+  **H**DU **D**ata**B**ase — an educational relational database kernel framework (inspired by CMU 15-445 BusTub) covering disk & buffer pool management, record layout, concurrent B+ tree (latch crabbing), SQL execution, 2PL, and MVCC, alongside an evolving DB+AI kernel prototype (`HangDB`).
+
+- **[db-camp](https://github.com/db-camp)** `C++` `Rust`  
+  Community infrastructure for the National College Computer System Capability Challenge (Database Track), co-maintaining [`rmdb-base`](https://github.com/db-camp/rmdb-base) (LSM-Tree storage engine framework) and [`TPCC-Tester`](https://github.com/db-camp/TPCC-Tester).
+
+- **[ApolloMonasa/Stocker](https://github.com/ApolloMonasa/Stocker)** `Go` `TypeScript` `React`  
+  Multi-factor quantitative research and Sharpe-optimal portfolio construction platform built on Go microservices.
+
+---
+
+### ⚙️ Technical Stack
+
+| Area | Technologies & Domains |
+| :--- | :--- |
+| **Languages** | **Rust** (`std` & `no_std`), **C++** (C++17/20), **Go**, Python, C, SQL |
+| **Storage & Databases** | LSM-Tree, B+ Tree, Buffer Pool, MVCC / 2PL, Parquet / Columnar Storage, HNSW Vector Indexing, Apache DataFusion, PostgreSQL / MySQL |
+| **OS & Low-Level** | RISC-V Sv39 MM, VFS & Filesystems (Ext4, FAT32), Block Cache, VirtIO / Board Drivers, Linux ABI & LTP Differential Testing, AscendC |
+| **Engineering & Web** | Linux, QEMU, Docker, CMake, Git, gRPC / Protobuf, React / TypeScript |
