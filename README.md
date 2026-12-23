@@ -6,22 +6,6 @@ I am a sophomore/junior undergraduate student majoring in Computer Science from 
 
 ## Tech Stack
 
-### Frontend
-<p align="left">  
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=react&animation=spin&svgfill=15d8fe">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=typescript&svgfill=2d79c7">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=javascript&svgfill=f6df1c">
-</a>
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=CSS3&svgfill=028dd1">
-</a>
-</p>
-
 ### Backend
 <p><strong>Languages & Frameworks</strong></p>
 <p align="left">
@@ -55,9 +39,3 @@ I am a sophomore/junior undergraduate student majoring in Computer Science from 
 </a>
 </p>
 
-<p><strong>AscendC Operator Development</strong></p>
-<p align="left">
-<a href="https://github.com/harish-sethuraman/readme-components">
- <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=huawei&svgfill=C7000B">
-</a>
-</p>
